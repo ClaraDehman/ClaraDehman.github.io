@@ -18,7 +18,7 @@ redirect_from:
     <span class="plate__title">3D magneto-thermal evolution of neutron stars</span>
   </a>
   <a class="plate" href="/cme/">
-    <span class="plate__figure"><img src="/files/thumbs/cme-tangled-field.webp" width="360" height="360" decoding="async" alt="3D simulation of a newborn neutron star with a tangled magnetic field" loading="lazy"></span>
+    <span class="plate__figure"><img src="/files/thumbs/chiral-anomaly.webp" width="1134" height="880" decoding="async" alt="Diagram of the chiral anomaly: left- and right-handed electrons in parallel magnetic and electric fields, producing a chiral current" loading="lazy"></span>
     <span class="plate__title">Magnetar formation, helicity, and the chiral magnetic effect</span>
   </a>
   <a class="plate" href="/brakingindex/">
