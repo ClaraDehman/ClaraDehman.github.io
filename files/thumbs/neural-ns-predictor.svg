@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720">
+<rect width="960" height="720" fill="#ffffff"/>
+<g stroke-linecap="round">
+<line x1="250" y1="190.0" x2="480" y2="175.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="190.0" x2="480" y2="271.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="190.0" x2="480" y2="367.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="190.0" x2="480" y2="463.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="190.0" x2="480" y2="559.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="190.0" x2="480" y2="655.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="340.0" x2="480" y2="175.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="340.0" x2="480" y2="271.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="340.0" x2="480" y2="367.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="340.0" x2="480" y2="463.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="340.0" x2="480" y2="559.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="340.0" x2="480" y2="655.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="490.0" x2="480" y2="175.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="490.0" x2="480" y2="271.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="490.0" x2="480" y2="367.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="490.0" x2="480" y2="463.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="490.0" x2="480" y2="559.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="490.0" x2="480" y2="655.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="640.0" x2="480" y2="175.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="640.0" x2="480" y2="271.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="640.0" x2="480" y2="367.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="640.0" x2="480" y2="463.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="640.0" x2="480" y2="559.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="250" y1="640.0" x2="480" y2="655.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="175.0" x2="710" y2="190.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="175.0" x2="710" y2="340.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="175.0" x2="710" y2="490.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="175.0" x2="710" y2="640.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="271.0" x2="710" y2="190.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="271.0" x2="710" y2="340.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="271.0" x2="710" y2="490.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="271.0" x2="710" y2="640.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="367.0" x2="710" y2="190.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="367.0" x2="710" y2="340.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="367.0" x2="710" y2="490.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="367.0" x2="710" y2="640.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="463.0" x2="710" y2="190.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="463.0" x2="710" y2="340.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="463.0" x2="710" y2="490.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="463.0" x2="710" y2="640.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="559.0" x2="710" y2="190.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="559.0" x2="710" y2="340.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="559.0" x2="710" y2="490.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="559.0" x2="710" y2="640.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="655.0" x2="710" y2="190.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="655.0" x2="710" y2="340.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="655.0" x2="710" y2="490.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+<line x1="480" y1="655.0" x2="710" y2="640.0" stroke="#9FB4D6" stroke-width="2.5" stroke-opacity="0.6"/>
+</g>
+<circle cx="250" cy="190.0" r="36" fill="#E2A21A"/>
+<text x="192" y="206.0" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="50" fill="#0B1A33">L<tspan dy="11" font-size="30" font-style="normal" font-family="'Helvetica Neue', Arial, sans-serif">X</tspan></text>
+<circle cx="250" cy="340.0" r="36" fill="#E2A21A"/>
+<text x="192" y="356.0" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="50" fill="#0B1A33">P</text>
+<circle cx="250" cy="490.0" r="36" fill="#E2A21A"/>
+<text x="192" y="506.0" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="50" fill="#0B1A33">Ṗ</text>
+<circle cx="250" cy="640.0" r="36" fill="#E2A21A"/>
+<text x="192" y="656.0" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="50" fill="#0B1A33">t</text>
+<circle cx="480" cy="175.0" r="27" fill="#0B1A33"/>
+<circle cx="480" cy="271.0" r="27" fill="#0B1A33"/>
+<circle cx="480" cy="367.0" r="27" fill="#0B1A33"/>
+<circle cx="480" cy="463.0" r="27" fill="#0B1A33"/>
+<circle cx="480" cy="559.0" r="27" fill="#0B1A33"/>
+<circle cx="480" cy="655.0" r="27" fill="#0B1A33"/>
+<circle cx="710" cy="190.0" r="36" fill="#2D63B8"/>
+<text x="766" y="206.0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="50" fill="#0B1A33">B</text>
+<circle cx="710" cy="340.0" r="36" fill="#2D63B8"/>
+<text x="766" y="356.0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="50" fill="#0B1A33">B<tspan dy="11" font-size="30" font-style="normal" font-family="'Helvetica Neue', Arial, sans-serif">0</tspan></text>
+<circle cx="710" cy="490.0" r="36" fill="#2D63B8"/>
+<text x="766" y="506.0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="50" fill="#0B1A33">M</text>
+<circle cx="710" cy="640.0" r="36" fill="#2D63B8"/>
+<text x="766" y="652.0" font-family="'Helvetica Neue', Arial, sans-serif" font-size="34" fill="#0B1A33">env.</text>
+<text x="230" y="92" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="3" fill="#5B6B85">OBSERVED</text>
+<text x="480" y="92" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="3" fill="#5B6B85">NETWORK</text>
+<text x="730" y="92" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="3" fill="#5B6B85">INFERRED</text>
+</svg>
